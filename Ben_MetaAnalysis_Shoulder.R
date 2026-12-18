@@ -18,7 +18,7 @@ if (!dir.exists("Results_Shoulder")) dir.create("Results_Shoulder")
 all_sheets  <- excel_sheets('data/FINAL_NEW_GLP1_Shoulder_Data.xlsx') ####### NEW DEC 14, 2026
 
 
-sheet_names <- setdiff(all_sheets[-c(1,2,3,4,5,6)], "Stats Template")
+sheet_names <- setdiff(all_sheets, c("Stats Template","Overall Outcomes","Desired Outcomes","Raw Data","Overall Outcomes","Stats Mid Data"  ))
 
 
 
